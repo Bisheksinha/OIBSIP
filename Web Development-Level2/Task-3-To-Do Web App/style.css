@@ -13,7 +13,7 @@ body {
 }
 
 
-/* Main App */
+
 
 .todo-app {
     width: 100%;
@@ -22,7 +22,7 @@ body {
 }
 
 
-/* Header */
+
 
 .app-header {
     text-align: center;
@@ -44,13 +44,13 @@ body {
     color: #172554;
 }
 
-.app-header > p:last-child {
+.app-header>p:last-child {
     color: #64748b;
     font-size: 17px;
 }
 
 
-/* Add Task */
+
 
 .add-task-section {
     display: flex;
@@ -98,7 +98,6 @@ body {
 }
 
 
-/* Task Sections */
 
 .task-section {
     display: grid;
@@ -119,7 +118,7 @@ body {
 }
 
 
-/* List Header */
+
 
 .list-header {
     display: flex;
@@ -144,7 +143,7 @@ body {
 }
 
 
-/* Task List */
+
 
 .task-list {
     display: flex;
@@ -153,7 +152,6 @@ body {
 }
 
 
-/* Individual Task */
 
 .task-item {
     background: #f8fafc;
@@ -169,7 +167,6 @@ body {
 }
 
 
-/* Task Content */
 
 .task-content {
     display: flex;
@@ -204,7 +201,7 @@ body {
 }
 
 
-/* Completed Task */
+
 
 .task-item.completed {
     opacity: 0.8;
@@ -216,7 +213,7 @@ body {
 }
 
 
-/* Buttons */
+
 
 .task-actions {
     display: flex;
@@ -259,7 +256,7 @@ body {
 }
 
 
-/* Edit Input */
+
 
 .edit-input {
     width: 100%;
@@ -271,7 +268,7 @@ body {
 }
 
 
-/* Empty Message */
+
 
 .empty-message {
     text-align: center;
@@ -282,7 +279,7 @@ body {
 }
 
 
-/* Footer */
+
 
 footer {
     text-align: center;
@@ -293,7 +290,7 @@ footer {
 }
 
 
-/* Responsive */
+
 
 @media (max-width: 750px) {
 

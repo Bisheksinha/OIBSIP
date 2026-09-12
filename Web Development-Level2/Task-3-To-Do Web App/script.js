@@ -8,19 +8,19 @@ const pendingCount = document.getElementById("pendingCount");
 const completedCount = document.getElementById("completedCount");
 
 
-// Get saved tasks from localStorage
+
 
 let tasks = JSON.parse(localStorage.getItem("todoTasks")) || [];
 
 
-// Save tasks to localStorage
+
 
 function saveTasks() {
     localStorage.setItem("todoTasks", JSON.stringify(tasks));
 }
 
 
-// Format date and time
+
 
 function formatDate(dateString) {
 
@@ -33,7 +33,7 @@ function formatDate(dateString) {
 }
 
 
-// Add a new task
+
 
 function addTask() {
 
@@ -66,7 +66,7 @@ function addTask() {
 }
 
 
-// Mark task complete / pending
+
 
 function toggleTask(taskId) {
 
@@ -93,7 +93,7 @@ function toggleTask(taskId) {
 }
 
 
-// Delete task
+
 
 function deleteTask(taskId) {
 
@@ -105,7 +105,7 @@ function deleteTask(taskId) {
 }
 
 
-// Edit task
+
 
 function editTask(taskId) {
 
@@ -181,7 +181,7 @@ function editTask(taskId) {
 }
 
 
-// Save edited task
+
 
 function saveEditedTask(taskId, newText) {
 
@@ -208,7 +208,7 @@ function saveEditedTask(taskId, newText) {
 }
 
 
-// Prevent HTML injection in edited text
+
 
 function escapeHtml(text) {
 
@@ -220,7 +220,7 @@ function escapeHtml(text) {
 }
 
 
-// Create task element
+
 
 function createTaskElement(task) {
 
@@ -240,7 +240,7 @@ function createTaskElement(task) {
     taskContent.className = "task-content";
 
 
-    // Checkbox
+  
 
     const checkbox = document.createElement("input");
 
@@ -257,7 +257,7 @@ function createTaskElement(task) {
     );
 
 
-    // Task information
+   
 
     const taskInfo = document.createElement("div");
 
@@ -299,7 +299,7 @@ function createTaskElement(task) {
     taskContent.appendChild(taskInfo);
 
 
-    // Action buttons
+  
 
     const taskActions = document.createElement("div");
 
@@ -346,7 +346,7 @@ function createTaskElement(task) {
 }
 
 
-// Render all tasks
+
 
 function renderTasks() {
 
@@ -364,7 +364,7 @@ function renderTasks() {
     );
 
 
-    // Update counts
+    
 
     pendingCount.textContent =
         `${pending.length} pending`;
@@ -373,7 +373,7 @@ function renderTasks() {
         `${completed.length} completed`;
 
 
-    // Empty state - Pending
+   
 
     if (pending.length === 0) {
 
@@ -396,7 +396,7 @@ function renderTasks() {
     }
 
 
-    // Empty state - Completed
+
 
     if (completed.length === 0) {
 
@@ -421,7 +421,7 @@ function renderTasks() {
 }
 
 
-// Add task button
+
 
 addTaskBtn.addEventListener(
     "click",
@@ -429,7 +429,7 @@ addTaskBtn.addEventListener(
 );
 
 
-// Enter key also adds task
+
 
 taskInput.addEventListener(
     "keydown",
@@ -443,6 +443,6 @@ taskInput.addEventListener(
 );
 
 
-// Initial display
+
 
 renderTasks();

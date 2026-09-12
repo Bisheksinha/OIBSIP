@@ -195,7 +195,7 @@ function calculate(
     const second = parseFloat(secondNumber);
 
 
-    // Make sure both values are valid
+   
     if (
         Number.isNaN(first) ||
         Number.isNaN(second)
